@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>EcoKampus Volunteer Day</title>
+<link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+
+<!-- Part 1:
+Error 1 (Line 8): position static changed to relative.
+Error 2 (Line 39): "slides" changed to "slide".
+Error 3 (Line 45): slides[slideIndex] changed to slides[slideIndex - 1].
+Error 4 (Line 46): showSlides() changed to showSlides in setTimeout.
+Error 5 (Line 51): "Join" changed to "join".
+Error 6 (Line 52): progress <= 100 changed to progress < 100.
+Error 7 (Line 54): Added "%" to progress width.
+Error 8 (Line 58): Added "." before collapsible in querySelector.
+Error 9 (Line 61): Assignment "=" changed to comparison "!==".
+-->
+
+<!-- Vertical Side Navigation -->
+<nav class="sideNav">
+<a href="#homepage">HomePage</a>
+<a href="#slideshow">Gallery</a>
+<a href="#progress">Progress</a>
+<a href="#faq">FAQ</a>
+</nav>
+
+<main class="page-content">
+
+<!-- Homepage Banner -->
+<div class="banner" id="homepage">
+<img src="banner.jpg" alt="Students cleaning the beach">
+<h1 class="banner-text">EcoKampus Volunteer Day</h1>
+</div>
+
+<!-- Activities Slideshow -->
+<section id="slideshow" class="section">
+<h2>Activities</h2>
+<div class="slide">
+<img src="photo1.jpg" alt="Beach clean-up">
+</div>
+<div class="slide">
+<img src="photo2.jpg" alt="Tree planting">
+</div>
+<div class="slide">
+<img src="photo3.jpg" alt="Recycling booth">
+</div>
+</section>
+
+<!-- Volunteer Registration Progress -->
+<section id="progress" class="section">
+<h2>Volunteer Registration Progress</h2>
+<div class="progress-container">
+<div class="progress-bar" id="bar"></div>
+</div>
+<p id="percentage">0%</p>
+<button id="join">Join as Volunteer</button>
+<button id="reset">Reset</button>
+<p id="message"></p>
+</section>
+
+<!-- 3 questions for FAQ -->
+<section id="faq" class="section">
+<h2>Frequently Asked Questions</h2>
+
+<!-- First question -->
+<button class="collapsible">Who can join?</button>
+<div class="content">
+<p>All UMT students are welcome.</p>
+</div>
+
+<!-- Second question -->
+<button class="collapsible">What is the fee program?</button>
+<div class="content">
+<p>Its FREE! No matter if you're alone or groups, everyone got free pass!.</p>
+</div>
+
+<!-- Third question -->
+<button class="collapsible">What is the attire of the program?</button>
+<div class="content">
+<p>Wear clothes of your comfort. We would reccommend you to wear something light and not too thick.</p>
+</div>
+</section>
+
+</main>
+
+<script src="lab7_ExerA.js"></script>
+</body>
+</html>
+
