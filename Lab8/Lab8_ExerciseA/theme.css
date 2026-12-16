@@ -1,0 +1,187 @@
+:root {
+  --brand-teal: #0E7490;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
+}
+
+body {
+  background-color: var(--brand-sand);
+}
+
+/* Navbar */
+.navbar {
+  background-color: var(--brand-dark);
+}
+
+.navbar-brand {
+  color: #ffffff !important;
+  font-weight: 700;
+}
+
+.nav-link {
+  color: #ffffff !important;
+}
+
+.navbar-nav {
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+/* Butang CTA */
+.btn-cta {
+  background-color: var(--brand-accent);
+  color: var(--brand-dark);
+  font-weight: 600;
+  border: none;
+}
+
+.btn-cta:hover {
+  background-color: #e0a332;
+  color: var(--brand-dark);
+}
+
+/* Hero Carousel */
+.hero-box {
+  min-height: 75vh;
+  background-image: linear-gradient(rgba(11, 60, 73, 0.65), rgba(14, 116, 144, 0.65));
+  background-size: cover;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+}
+
+.hero-box h1 {
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  font-weight: 700;
+}
+
+.hero-box p {
+  margin-bottom: 1.5rem;
+}
+
+/* Jarak & Tajuk Seksyen */
+#about,
+#rooms,
+#contact {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+#faq {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+#about h3,
+#rooms h3,
+#faq h3,
+#contact h3 {
+  color: var(--brand-dark);
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+#rooms h3 {
+  text-align: center;
+}
+
+#about svg {
+  border-radius: 0.5rem;
+}
+
+/* Kad Bilik */
+.card {
+  height: 100%;
+}
+
+.card-popular {
+  border: 2px solid var(--brand-teal);
+}
+
+.room-img {
+  height: 180px;
+  background-size: cover;
+}
+
+.room-1 {
+  background-image: linear-gradient(135deg, #5EB1C7, #0E7490);
+}
+
+.room-2 {
+  background-image: linear-gradient(135deg, #F2B544, #0E7490);
+}
+
+.room-3 {
+  background-image: linear-gradient(135deg, #A9D6E5, #0B3C49);
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-title {
+  font-weight: 700;
+}
+
+.badge {
+  background-color: #6c757d;
+  color: #ffffff;
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.badge-popular {
+  background-color: var(--brand-accent);
+  color: #212529;
+}
+
+.card-footer {
+  background-color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Footer */
+.footer {
+  background-color: var(--brand-dark);
+  color: #ffffff;
+  text-align: center;
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+.footer-title {
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.footer-info {
+  font-size: 0.875rem;
+  margin-bottom: 0;
+}
+
+/* Modal */
+.modal-theme {
+  background-color: var(--brand-teal);
+  color: #ffffff;
+}
+
+.promo-note {
+  color: #6c757d;
+  font-size: 0.875rem;
+  margin-bottom: 0;
+}
